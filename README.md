@@ -65,7 +65,7 @@ const { chromium } = require('playwright');
 ## Related
 
 - Owning skill: `/charly-hermes:hermes-playwright` — the Playwright Chromium layer
-- Runtime parent: `/charly-hermes:hermes` (the base agent box)
+- Runtime parent: `/charly-hermes:hermes-layer` (the hermes agent candy, `pod-hermes`)
 - Sibling: `/charly-hermes:playwright-layer` (OpenClaw AI snapshots)
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella

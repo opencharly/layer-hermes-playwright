@@ -70,7 +70,7 @@ hermes-playwright-skill:
         owner: hermes-playwright
         description: |-
             Hermes AI agent box with Playwright Chromium browser for web automation.
-            Builds on top of the headless hermes box, adding Chromium and system deps.
+            Builds on top of the hermes agent candy (pod-hermes), adding Chromium and system deps.
             MUST be invoked before building, deploying, configuring, or troubleshooting the hermes-playwright box.
 
 # ---------------------------------------------------------------------------
